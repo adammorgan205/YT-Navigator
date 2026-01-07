@@ -1,0 +1,39 @@
+# YT-Navigator 🚀
+
+**YT-Navigator** is a powerful Chrome extension designed to enhance your YouTube experience. It provides advanced tools for navigating, filtering, and searching through comments effortlessly.
+
+## ✨ Features
+* 🔍 **Advanced Comment Search:** Find specific keywords within thousands of comments instantly.
+* ⏳ **Smart Timestamps:** Easily locate and jump to specific moments mentioned in the comments.
+* 🎯 **Instant Filtering:** Filter comments by date, relevance, or specific criteria.
+* ⚡ **Lightweight & Fast:** Designed to work smoothly without slowing down your browser.
+
+---
+
+## 📥 How to Install (Manual Installation)
+
+Since this extension is not currently on the Chrome Web Store, you can install it manually by following these steps:
+
+### 1. Download the Extension
+* Go to the **[Releases](https://github.com/adammorgan205/YT-Navigator/releases)** section on the right side of this page.
+* Download the `YT-Navigator.zip` file.
+* Extract (Unzip) the file to a folder on your computer.
+
+### 2. Enable Developer Mode in Chrome
+* Open Google Chrome and type `chrome://extensions/` in the address bar.
+* In the top right corner, switch the **Developer mode** toggle to **ON**.
+
+### 3. Load the Extension
+* Click the **Load unpacked** button that appears in the top left.
+* Select the folder where you extracted the files (the folder containing `manifest.json`).
+* **Success!** The YT-Navigator icon should now appear in your extensions list.
+
+---
+
+## 🛠 Usage
+Once installed, open any YouTube video. The YT-Navigator panel will appear near the comment section or as a popup from the extension icon, allowing you to start searching and filtering immediately.
+
+---
+
+## 📄 License
+All rights reserved. This software is for personal use only. Redistribution or modification of the source code is not permitted without the author's consent.
